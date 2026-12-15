@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+color card_background
+color card_border
+color chip_background
+color chip_text
+color screen_background
+color text_dark
+color text_grey
+drawable bg_card
+drawable bg_chip
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id recyclerView
+id textCategory
+id textCommand
+id textPurpose
+layout activity_main
+layout item_command
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.MainSection
+xml backup_rules
+xml data_extraction_rules
