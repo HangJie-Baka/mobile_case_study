@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Command Cheat Sheet</string>
+    <string name="search_hint">Search commands…</string>
+    <string name="sort">Sort</string>
+    <string name="add_new">Add new</string>
+    <string name="learning">Learning</string>
+    <string name="mastered">Mastered</string>
+</resources>
