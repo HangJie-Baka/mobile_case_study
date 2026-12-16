@@ -5,4 +5,8 @@
     <string name="add_new">Add new</string>
     <string name="learning">Learning</string>
     <string name="mastered">Mastered</string>
+    <string name="command_hint">e.g. git rebase -i HEAD-3</string>
+    <string name="Purpose_hint">What does it do?</string>
+    <string name="Category_hint">Git / Linux / Docker</string>
+    <string name="Example_hint">$ command --option</string>
 </resources>
