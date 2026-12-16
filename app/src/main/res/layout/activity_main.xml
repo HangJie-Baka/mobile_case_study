@@ -2,7 +2,7 @@
 <!--
     MAIN SCREEN
     Top:    header (search + sort)   -> layout_header.xml
-    Middle: empty, for teammates (list goes here)
+    Middle: command list (RecyclerView)
     Bottom: "Add new" button + footer (Learning / Mastered)
     Drawer: sidebar (navigation)     -> sidebar.xml
 -->
@@ -29,7 +29,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
-        <!-- CONTENT AREA: empty for now, teammates put the list here -->
+        <!-- CONTENT AREA: command list -->
         <FrameLayout
             android:id="@+id/contentContainer"
             android:layout_width="0dp"
@@ -37,7 +37,16 @@
             app:layout_constraintBottom_toTopOf="@id/bottomNav"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/header" />
+            app:layout_constraintTop_toBottomOf="@id/header">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:padding="8dp" />
+
+        </FrameLayout>
 
         <!-- FOOTER: "Add new" button -->
         <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
