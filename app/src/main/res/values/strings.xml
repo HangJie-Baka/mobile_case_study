@@ -9,4 +9,18 @@
     <string name="Purpose_hint">What does it do?</string>
     <string name="Category_hint">Git / Linux / Docker</string>
     <string name="Example_hint">$ command --option</string>
+    <string name="word_details">Word Details</string>
+    <string name="meaning">Meaning</string>
+    <string name="synonym">Synonym</string>
+    <string name="details">Details</string>
+    <string name="done">Done</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="confirm_delete_title">Are you sure?</string>
+    <string name="confirm_delete_message">You want to delete this word? Action can not be undone.</string>
+    <string name="confirm_completed_title">Are you sure?</string>
+    <string name="confirm_completed_message">Do you want to move this word to completed list</string>
 </resources>
