@@ -49,4 +49,8 @@
     <!-- Sidebar (extra, not in the brief) -->
     <string name="sidebar_title">Sidebar Navigation</string>
     <string name="home">Home</string>
+
+    <string name="empty_search">No matching word</string>
+    <string name="error_required">Title and meaning are required</string>
+    <string name="already_completed">This word is already completed</string>
 </resources>

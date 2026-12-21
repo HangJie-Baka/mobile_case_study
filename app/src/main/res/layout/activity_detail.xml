@@ -11,10 +11,11 @@
     tools:context=".WordDetailActivity">
 
     <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
-        android:id="@+id/toolbar"
         android:background="@color/card_background"
+        app:navigationIcon="?attr/homeAsUpIndicator"
         app:title="@string/word_details"
         app:titleTextAppearance="?attr/textAppearanceTitleMedium" />
 

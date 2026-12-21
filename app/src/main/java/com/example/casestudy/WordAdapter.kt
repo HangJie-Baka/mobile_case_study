@@ -8,8 +8,18 @@ import androidx.core.view.isVisible
 import androidx.recyclerview.widget.RecyclerView
 
 
-class WordAdapter(private val words: List<Word>) :
-    RecyclerView.Adapter<WordAdapter.WordViewHolder>() {
+class WordAdapter(
+    private val onClick: (Word) -> Unit // higher-order function: runs when a card is tapped
+) : RecyclerView.Adapter<WordAdapter.WordViewHolder>() {
+
+    private val words = mutableListOf<Word>()
+
+    // Called by MainActivity whenever the visible list changes (search / sort / tab).
+    fun submit(newWords: List<Word>) {
+        words.clear()
+        words.addAll(newWords)
+        notifyDataSetChanged()
+    }
 
     // Holds the TextViews of one card, so we only look them up once.
     class WordViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
@@ -33,6 +43,7 @@ class WordAdapter(private val words: List<Word>) :
         holder.textSynonym.isVisible = word.synonym.isNotBlank()
         holder.textDefinition.text =
             holder.itemView.context.getString(R.string.definition, word.meaning)
+        holder.itemView.setOnClickListener { onClick(word) }
     }
 
 
