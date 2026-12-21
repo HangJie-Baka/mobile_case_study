@@ -16,6 +16,7 @@ class KJActivity : AppCompatActivity() {
     private var wordId: Long = -1L
     private var editingWord: Word? = null
 
+    // Difficulty: Hard - Explanation: Initializes the add/update form, loads the existing word in edit mode and validates and saves the word to Room when the button is pressed.
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_kj)

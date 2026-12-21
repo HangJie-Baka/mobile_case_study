@@ -18,6 +18,7 @@ class WordDetailActivity : AppCompatActivity() {
     private var word: Word? = null
     private var wordId: Long = -1L
 
+    // Difficulty: Normal - Explanation: Loads the word from Room by id, displays its fields and wires the back arrow, Done, Update and Delete buttons.
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_detail)
@@ -49,6 +50,7 @@ class WordDetailActivity : AppCompatActivity() {
         findViewById<MaterialButton>(R.id.btnDelete).setOnClickListener { confirmDelete() }
     }
 
+    // Difficulty: Easy - Explanation: Opens the add/update form in edit mode by passing the current word id.
     private fun openEditForm() {
         startActivity(
             Intent(this, KJActivity::class.java)
@@ -56,6 +58,7 @@ class WordDetailActivity : AppCompatActivity() {
         )
     }
 
+    // Difficulty: Normal - Explanation: Shows a confirmation dialog and deletes the word from Room before closing the screen.
     private fun confirmDelete() {
         val current = word ?: return
         MaterialAlertDialogBuilder(this)
@@ -71,6 +74,7 @@ class WordDetailActivity : AppCompatActivity() {
             .show()
     }
 
+    // Difficulty: Normal - Explanation: Checks whether the word is already completed, then asks for confirmation and marks it completed in Room.
     private fun confirmCompleted() {
         val current = word ?: return
         if (current.completed) {

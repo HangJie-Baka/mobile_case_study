@@ -36,6 +36,7 @@ class MainActivity : AppCompatActivity() {
     private var sortByTitle: Boolean = true
     private var ascending: Boolean = true
 
+    // Difficulty: Normal - Explanation: Sets up the main screen, applies window insets and connects the list, search, sort dialog, add button, bottom tabs and Room observer.
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -82,7 +83,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    // Filter -> search -> sort -> show.
+    // Difficulty: Normal - Explanation: Filters words by tab and search query, sorts them, updates the RecyclerView and toggles the empty state.
     private fun render() {
         val visible = allWords
             .filter { it.completed == showCompleted }
@@ -109,6 +110,7 @@ class MainActivity : AppCompatActivity() {
         )
     }
 
+    // Difficulty: Easy - Explanation: Opens the details screen for the selected word by passing its id in an Intent.
     private fun openDetails(word: Word) {
         startActivity(
             Intent(this, WordDetailActivity::class.java)
@@ -116,6 +118,7 @@ class MainActivity : AppCompatActivity() {
         )
     }
 
+    // Difficulty: Normal - Explanation: Shows the sort dialog, restores the current choices and applies the selected order and field when Done is tapped.
     private fun showSortDialog() {
         val view = layoutInflater.inflate(R.layout.dialog_sort, null)
         val rbAscending = view.findViewById<RadioButton>(R.id.rbAscending)
