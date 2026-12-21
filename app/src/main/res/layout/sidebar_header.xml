@@ -20,7 +20,7 @@
             android:layout_height="wrap_content"
             android:textAppearance="?attr/textAppearanceHeadlineSmall"
             android:textColor="?attr/colorOnPrimaryContainer"
-            android:text="Sidebar Navigation"/>
+            android:text="@string/sidebar_title"/>
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

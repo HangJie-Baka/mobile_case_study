@@ -55,13 +55,3 @@ class WordDetailActivity: AppCompatActivity() {
         const val EXTRA_WORD_ID = "extra_word_id"
     }
 }
-
-
-data class Word(
-    val id: Long = 0, // Long hold more value compare to Double.
-    val title: String,
-    val meaning: String,
-    val synonym: String,
-    val details: String,
-    val completed: Boolean = false
-)
