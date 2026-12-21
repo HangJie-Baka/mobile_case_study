@@ -1,7 +1,12 @@
 package com.example.casestudy
 
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "words")
 data class Word(
-    val id: Long = 0, // Long holds more values than Int, and Room needs a stable id.
+    @PrimaryKey(autoGenerate = true)
+    val id: Long = 0, // 0 means "not saved yet", Room fills the real id.
     val title: String,
     val meaning: String,
     val synonym: String,
