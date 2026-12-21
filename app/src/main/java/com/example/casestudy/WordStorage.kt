@@ -15,25 +15,27 @@ import androidx.room.Update
 @Dao
 interface WordDao {
 
-    // All words. LiveData means Room re-runs this query and pushes new data
-    // whenever the table changes (insert / update / delete).
+    // Difficulty: Easy - Explanation: Returns a live list of all words ordered by creation date, updating automatically when the table changes.
     @Query("SELECT * FROM words ORDER BY createdAt DESC")
     fun getAll(): LiveData<List<Word>>
 
-    // One word, observed; emits null if it was deleted.
+    // Difficulty: Easy - Explanation: Returns a live word for the given id so the details screen updates or closes if it is deleted.
     @Query("SELECT * FROM words WHERE id = :id LIMIT 1")
     fun observeWord(id: Long): LiveData<Word?>
 
-    // One word, one-shot read (used to fill the edit form).
+    // Difficulty: Easy - Explanation: Fetches one word by id once, used to prefill the edit form.
     @Query("SELECT * FROM words WHERE id = :id LIMIT 1")
     suspend fun getById(id: Long): Word?
 
+    // Difficulty: Easy - Explanation: Inserts a new word into the Room database, replacing any conflicting row.
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insert(word: Word)
 
+    // Difficulty: Easy - Explanation: Updates an existing word in the Room database.
     @Update
     suspend fun update(word: Word)
 
+    // Difficulty: Easy - Explanation: Deletes the given word from the Room database.
     @Delete
     suspend fun delete(word: Word)
 }
@@ -41,13 +43,14 @@ interface WordDao {
 @Database(entities = [Word::class], version = 1, exportSchema = false)
 abstract class WordDatabase : RoomDatabase() {
 
+    // Difficulty: Easy - Explanation: Provides the DAO used to access the words table.
     abstract fun wordDao(): WordDao
 
     companion object {
         @Volatile
         private var INSTANCE: WordDatabase? = null
 
-        // Only one database instance should exist in the whole app.
+        // Difficulty: Normal - Explanation: Creates and reuses the single database instance for the whole app in a thread-safe way.
         fun getInstance(context: Context): WordDatabase =
             INSTANCE ?: synchronized(this) {
                 INSTANCE ?: Room.databaseBuilder(

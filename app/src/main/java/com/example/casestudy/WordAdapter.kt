@@ -14,7 +14,7 @@ class WordAdapter(
 
     private val words = mutableListOf<Word>()
 
-    // Called by MainActivity whenever the visible list changes (search / sort / tab).
+    // Difficulty: Easy - Explanation: Replaces the adapter's word list with the filtered and sorted result and refreshes the RecyclerView.
     fun submit(newWords: List<Word>) {
         words.clear()
         words.addAll(newWords)
@@ -28,6 +28,7 @@ class WordAdapter(
         val textDefinition: TextView = itemView.findViewById(R.id.textDefinition)
     }
 
+    // Difficulty: Easy - Explanation: Inflates one word card layout and wraps it in a WordViewHolder.
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): WordViewHolder {
         val view = LayoutInflater.from(parent.context)
             .inflate(R.layout.item_word, parent, false)
@@ -35,6 +36,7 @@ class WordAdapter(
     }
 
 
+    // Difficulty: Easy - Explanation: Binds a word's title, synonym and definition to a card and sets its click handler.
     override fun onBindViewHolder(holder: WordViewHolder, position: Int) {
         val word = words[position]
         holder.textTitle.text = word.title
@@ -47,5 +49,6 @@ class WordAdapter(
     }
 
 
+    // Difficulty: Easy - Explanation: Returns how many words are currently displayed in the list.
     override fun getItemCount(): Int = words.size
 }
