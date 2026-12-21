@@ -1,14 +1,24 @@
 <resources>
-    <string name="app_name">Command Cheat Sheet</string>
-    <string name="search_hint">Search commands…</string>
+    <string name="app_name">Word Learning</string>
+    <string name="search_hint">Search</string>
     <string name="sort">Sort</string>
-    <string name="add_new">Add new</string>
-    <string name="learning">Learning</string>
-    <string name="mastered">Mastered</string>
-    <string name="command_hint">e.g. git rebase -i HEAD-3</string>
-    <string name="Purpose_hint">What does it do?</string>
-    <string name="Category_hint">Git / Linux / Docker</string>
-    <string name="Example_hint">$ command --option</string>
+    <string name="add_new">Add New</string>
+
+    <!-- Bottom navigation -->
+    <string name="new_word">New Word</string>
+    <string name="completed_word">Completed Word</string>
+
+    <!-- Add / Update word form -->
+    <string name="add_new_word">Add New Word</string>
+    <string name="update_word">Update Word</string>
+    <string name="title_hint">Title</string>
+    <string name="meaning_hint">Meaning</string>
+    <string name="synonyms">Synonyms</string>
+    <string name="synonyms_hint">Synonym</string>
+    <string name="details_hint">Details</string>
+    <string name="add">Add</string>
+
+    <!-- Word details screen -->
     <string name="word_details">Word Details</string>
     <string name="meaning">Meaning</string>
     <string name="synonym">Synonym</string>
@@ -22,5 +32,21 @@
     <string name="confirm_delete_title">Are you sure?</string>
     <string name="confirm_delete_message">You want to delete this word? Action can not be undone.</string>
     <string name="confirm_completed_title">Are you sure?</string>
-    <string name="confirm_completed_message">Do you want to move this word to completed list</string>
+    <string name="confirm_completed_message">Do you want to move this word to completed list?</string>
+
+    <!-- List -->
+    <string name="definition">Definition: %1$s</string>
+    <string name="empty_state">You have no word yet</string>
+
+    <!-- Sort dialog (Figure 1, third screen) -->
+    <string name="sort_order">Sort order</string>
+    <string name="ascending">Ascending</string>
+    <string name="descending">Descending</string>
+    <string name="sort_by">Sort by</string>
+    <string name="title">Title</string>
+    <string name="date">Date</string>
+
+    <!-- Sidebar (extra, not in the brief) -->
+    <string name="sidebar_title">Sidebar Navigation</string>
+    <string name="home">Home</string>
 </resources>

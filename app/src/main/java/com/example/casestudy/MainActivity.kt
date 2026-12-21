@@ -19,20 +19,22 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
-        // Command list (Peter)
-        val commands = listOf(
-            Command("git rebase -i HEAD~3", "Rewrite the last 3 commits interactively.", "Git"),
-            Command("docker ps -a", "List all containers, including stopped ones.", "Docker"),
-            Command("chmod +x script.sh", "Make a file executable.", "Linux"),
-            Command("git stash pop", "Restore the latest stashed changes.", "Git"),
-            Command("git status", "Show which files are changed.", "Git"),
-            Command("docker images", "List all images.", "Docker"),
-            Command("ls -la", "List all files, including hidden ones.", "Linux"),
-            Command("df -h", "Show free disk space.", "Linux")
+        // Word list (Peter) - sample data until Room is added.
+        val words = listOf(
+            Word(1L, "Hello", "A greeting used when you meet someone.", "Greeting",
+                "Hello, nice to meet you."),
+            Word(2L, "Ephemeral", "Lasting for a very short time.", "Short-lived",
+                "The beauty of the sunset was ephemeral."),
+            Word(3L, "Serendipity", "A happy discovery that happens by chance.", "Luck",
+                "Finding that cafe was pure serendipity."),
+            Word(4L, "Resilient", "Able to recover quickly from difficulty.", "Tough",
+                "Children are often more resilient than adults."),
+            Word(5L, "Meticulous", "Showing great attention to detail.", "Careful",
+                "She kept meticulous notes during the experiment.")
         )
 
         val recyclerView = findViewById<RecyclerView>(R.id.recyclerView)
         recyclerView.layoutManager = LinearLayoutManager(this, LinearLayoutManager.VERTICAL, false)
-        recyclerView.adapter = CommandAdapter(commands)
+        recyclerView.adapter = WordAdapter(words)
     }
 }

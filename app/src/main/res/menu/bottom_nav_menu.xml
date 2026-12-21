@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Footer tabs: Learning and Mastered -->
+<!-- Footer tabs: New Word and Completed Word (Figure 1) -->
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
-        android:id="@+id/nav_learning"
+        android:id="@+id/nav_new_word"
         android:icon="@drawable/ic_learning"
-        android:title="@string/learning" />
+        android:title="@string/new_word" />
     <item
-        android:id="@+id/nav_mastered"
+        android:id="@+id/nav_completed_word"
         android:icon="@drawable/ic_mastered"
-        android:title="@string/mastered" />
+        android:title="@string/completed_word" />
 </menu>

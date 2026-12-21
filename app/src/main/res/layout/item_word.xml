@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- ONE CARD. The RecyclerView uses this same design for every command. -->
+<!-- ONE CARD. The RecyclerView uses this same design for every word. -->
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="8dp"
-    app:cardBackgroundColor="#FFFFFF"
+    app:cardBackgroundColor="@color/card_background"
     app:cardCornerRadius="12dp"
     app:cardElevation="0dp"
-    app:strokeColor="#E5E7EB"
+    app:strokeColor="@color/card_border"
     app:strokeWidth="1dp">
 
     <LinearLayout
@@ -17,41 +17,40 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-        <!-- Row 1: command (left) and category (right) -->
+        <!-- Row 1: title (left) and synonym chip (right) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal">
 
             <TextView
-                android:id="@+id/textCommand"
+                android:id="@+id/textTitle"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:fontFamily="monospace"
-                android:textColor="#111827"
+                android:textColor="@color/text_dark"
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
             <TextView
-                android:id="@+id/textCategory"
+                android:id="@+id/textSynonym"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:background="#E8EFFD"
+                android:background="@color/chip_background"
                 android:paddingHorizontal="10dp"
                 android:paddingVertical="3dp"
-                android:textColor="#1D4ED8"
+                android:textColor="@color/chip_text"
                 android:textSize="13sp"
                 android:textStyle="bold" />
         </LinearLayout>
 
-        <!-- Row 2: what the command does -->
+        <!-- Row 2: definition -->
         <TextView
-            android:id="@+id/textPurpose"
+            android:id="@+id/textDefinition"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:textColor="#4B5563"
+            android:textColor="@color/text_grey"
             android:textSize="14sp" />
 
     </LinearLayout>

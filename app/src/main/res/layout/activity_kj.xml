@@ -1,148 +1,144 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    ADD / UPDATE WORD FORM (Figure 3)
+    The same screen is reused for both modes:
+    KJActivity decides the title and button text from the Intent extra.
+-->
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    tools:context=".KJActivity">
 
-    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:background="#F3F4F8">
+        android:background="@color/screen_background"
+        android:orientation="vertical">
 
-<!--          header-->
+        <!-- Header -->
         <TextView
+            android:id="@+id/tvFormTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Add New Command"
+            android:background="@color/card_background"
+            android:padding="16dp"
+            android:text="@string/add_new_word"
+            android:textColor="@color/text_dark"
             android:textSize="20sp"
-            android:textStyle="bold"
-            android:textColor="#111827"
-            android:background="#FFFFFF"
-            android:padding="16dp" />
+            android:textStyle="bold" />
 
-<!--        command-->
-
+        <!-- Title -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Command"
-            android:textStyle="bold"
-            android:textColor="#374151"
-            android:layout_marginTop="16dp"
             android:layout_marginStart="16dp"
-            android:layout_marginEnd="16dp" />
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/title"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold" />
 
         <EditText
-            android:id="@+id/etCommand"
+            android:id="@+id/etTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="@string/command_hint"
-            android:background="@drawable/edit_text_bg"
-            android:padding="14dp"
             android:layout_margin="16dp"
-            android:inputType="text" />
+            android:background="@drawable/edit_text_bg"
+            android:hint="@string/title_hint"
+            android:inputType="text"
+            android:padding="14dp" />
 
-
-<!--        Purpose-->
-
-
+        <!-- Meaning -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Purpose"
-            android:textStyle="bold"
-            android:textColor="#374151"
-            android:layout_marginTop="16dp"
             android:layout_marginStart="16dp"
-            android:layout_marginEnd="16dp" />
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/meaning"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold" />
 
         <EditText
-            android:id="@+id/etPurpose"
+            android:id="@+id/etMeaning"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="@string/Purpose_hint"
-            android:background="@drawable/edit_text_bg"
-            android:padding="14dp"
             android:layout_marginTop="8dp"
             android:layout_marginStart="16dp"
             android:layout_marginEnd="16dp"
-            android:inputType="text" />
+            android:background="@drawable/edit_text_bg"
+            android:hint="@string/meaning_hint"
+            android:inputType="text"
+            android:padding="14dp" />
 
-<!--        Category-->
-
-
+        <!-- Synonyms -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Category"
-            android:textStyle="bold"
-            android:textColor="#374151"
-            android:layout_marginTop="16dp"
             android:layout_marginStart="16dp"
-            android:layout_marginEnd="16dp" />
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/synonyms"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold" />
 
         <EditText
-            android:id="@+id/etCategory"
+            android:id="@+id/etSynonym"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="@string/Category_hint"
-            android:background="@drawable/edit_text_bg"
-            android:padding="14dp"
             android:layout_marginTop="8dp"
             android:layout_marginStart="16dp"
             android:layout_marginEnd="16dp"
-            android:inputType="text" />
+            android:background="@drawable/edit_text_bg"
+            android:hint="@string/synonyms_hint"
+            android:inputType="text"
+            android:padding="14dp" />
 
-<!--        Example-->
+        <!-- Details -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Example"
-            android:textStyle="bold"
-            android:textColor="#374151"
-            android:layout_marginTop="16dp"
             android:layout_marginStart="16dp"
-            android:layout_marginEnd="16dp" />
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/details"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold" />
 
         <EditText
-            android:id="@+id/etExample"
+            android:id="@+id/etDetails"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="@string/Example_hint"
-            android:background="@drawable/edit_text_bg"
-            android:padding="14dp"
             android:layout_marginTop="8dp"
             android:layout_marginStart="16dp"
             android:layout_marginEnd="16dp"
-            android:inputType="text" />
+            android:background="@drawable/edit_text_bg"
+            android:gravity="top|start"
+            android:hint="@string/details_hint"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:padding="14dp" />
 
-<!--        button-->
-
-        <!-- 弹簧：占满剩下的空间 -->
+        <!-- Spring: pushes the button to the bottom -->
         <View
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1" />
 
-        <Button
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnAdd"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Add"
-            android:textStyle="bold"
-            android:textColor="#FFFFFF"
-            android:backgroundTint="#1D4ED8"
             android:layout_margin="16dp"
-            android:paddingTop="24dp"
-            android:paddingBottom="24dp" />
-
-
-
-
+            android:paddingTop="16dp"
+            android:paddingBottom="16dp"
+            android:text="@string/add"
+            android:textStyle="bold"
+            app:backgroundTint="@color/chip_text"
+            app:cornerRadius="24dp" />
 
     </LinearLayout>
 
